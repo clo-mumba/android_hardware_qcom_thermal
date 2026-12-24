@@ -3603,6 +3603,7 @@ namespace thermal {
 		{634, parrot_common}, //Netrani Gaming SKU without modem
 		{638, parrot_common}, //SM7435P
 		{663, parrot_common}, //SM7435
+		{715, parrot_common}, //SM6435
 		{713, parrot_common}, //Netrani APQ
 		{714, parrot_common}, //Netrani APQ
 		{715, parrot_common}, //Netrani Lite
@@ -3693,6 +3694,7 @@ namespace thermal {
 		{613, parrot_specific}, //Netrani APQ
 		{631, parrot_specific},
 		{663, parrot_specific}, //Netrani pro
+		{715, parrot_specific}, //SM6435
 		{713, parrot_specific},
 		{714, parrot_specific}, //Netrani APQ
 		{339, sensor_cfg_msmnile_specific},
