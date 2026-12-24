@@ -3762,6 +3762,7 @@ namespace thermal {
 		{634, parrot_common}, //Netrani Gaming SKU without modem
 		{638, parrot_common}, //SM7435P
 		{663, parrot_common}, //SM7435
+		{715, parrot_common}, //SM6435
 		{486, sensor_cfg_monaco}, // monaco
 		{517, sensor_cfg_monaco}, // monaco
 		{660, canoe_common}, //Canoe
@@ -3827,6 +3828,7 @@ namespace thermal {
 		{613, parrot_specific}, //Netrani APQ
 		{631, parrot_specific},
 		{663, parrot_specific}, //Netrani pro
+		{715, parrot_specific}, //SM6435
 		{660, canoe_specific}, //Canoe
 		{661, canoe_specific}, //Canoep
 		{722, canoe_specific}, //Alana
